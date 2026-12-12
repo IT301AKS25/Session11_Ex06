@@ -12,11 +12,11 @@ SIZES = (1000, 2000, 4000)
 
 def show_menu():
     """Hiển thị menu chức năng."""
-    print("\n===== JOLLIBEE KITCHEN DISPLAY =====")
-    print("1. Xem màn hình bếp")
-    print("2. Thêm đơn hàng")
-    print("3. Hoàn thành đơn hàng")
-    print("4. Đo thời gian")
+    print("\n===== JOLLIBEE - MÀN HÌNH BẾP =====")
+    print("1. Xem màn hình")
+    print("2. Thêm đơn")
+    print("3. Bếp làm xong đơn")
+    print("4. Đo ba cách giữ N đơn gần nhất")
     print("5. Thoát")
 
 

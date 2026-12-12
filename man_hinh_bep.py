@@ -11,14 +11,15 @@ class Board:
         self.issued = 0
 
 
+
 def make_board():
     """Tạo màn hình bếp mới với 5 đơn hàng mẫu."""
     board = Board()
 
     board.orders.extend([
         ("JB001", "Gà giòn 2 miếng"),
-        ("JB002", "Chưa có tên món trong đề"),
-        ("JB003", "Chưa có tên món trong đề"),
+        ("JB002", "Mì Ý sốt bò"),
+        ("JB003", "Burger tôm"),
         ("JB004", "Gà giòn 1 miếng"),
         ("JB005", "Kem sundae")
     ])
@@ -26,6 +27,7 @@ def make_board():
     board.issued = 5
 
     return board
+
 
 
 def add_order(board, text):
